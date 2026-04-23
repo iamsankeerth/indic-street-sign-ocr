@@ -1,0 +1,101 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Build outputs
+dist/
+build/
+
+# Model caches (large files)
+*.pth
+*.pkl
+*.h5
+.cache/
+*.cache
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# Python egg files
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+
+# Model downloads (large files - will be downloaded on first run)
+models/
+*.onnx
+*.pdmodel
+*.pdiparams
+*.pdopt
+
+# Dataset (large files)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+dataset/
+datasets/
+
+# Benchmark results (optional - comment out if you want to track these)
+benchmark-results/*/
+!benchmark-results/.gitkeep
+
+# Config files with sensitive data
+config.local.js
+secrets.json
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Windows
+*.exe
+*.dll
+*.bat
+
+# Mac
+.AppleDouble
+.LSOverride

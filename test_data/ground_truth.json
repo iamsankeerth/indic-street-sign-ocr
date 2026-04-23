@@ -1,0 +1,221 @@
+{
+  "version": "1.0",
+  "description": "Ground truth for Indic OCR benchmark",
+  "extracted_from": "scripts/batch-eval.js",
+  "total_tests": 20,
+  "images_base_path": "../indian-scene-text-dataset/Images",
+  "test_cases": [
+    {
+      "id": 1,
+      "name": "Malayalam word 1",
+      "language": "mal",
+      "expected_text": "അകവൂർ",
+      "filename": "അകവൂർ_22_2655_0.jpg",
+      "operation": "normal",
+      "image_path": "../indian-scene-text-dataset/Images/അകവൂർ_22_2655_0.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Malayalam word 1 invert",
+      "language": "mal",
+      "expected_text": "അകവൂർ",
+      "filename": "അകവൂർ_22_2655_0.jpg",
+      "operation": "invert",
+      "image_path": "../indian-scene-text-dataset/Images/അകവൂർ_22_2655_0.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Malayalam word 1 binarize",
+      "language": "mal",
+      "expected_text": "അകവൂർ",
+      "filename": "അകവൂർ_22_2655_0.jpg",
+      "operation": "binarize",
+      "image_path": "../indian-scene-text-dataset/Images/അകവൂർ_22_2655_0.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Telugu word 1",
+      "language": "tel",
+      "expected_text": "అజయ్",
+      "filename": "అజయ్_25_2491_2.jpg",
+      "operation": "normal",
+      "image_path": "../indian-scene-text-dataset/Images/అజయ్_25_2491_2.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Telugu word 1 invert",
+      "language": "tel",
+      "expected_text": "అజయ్",
+      "filename": "అజయ్_25_2491_2.jpg",
+      "operation": "invert",
+      "image_path": "../indian-scene-text-dataset/Images/అజయ్_25_2491_2.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Telugu word 1 binarize",
+      "language": "tel",
+      "expected_text": "అజయ్",
+      "filename": "అజయ్_25_2491_2.jpg",
+      "operation": "binarize",
+      "image_path": "../indian-scene-text-dataset/Images/అజయ్_25_2491_2.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Tamil word 1",
+      "language": "tam",
+      "expected_text": "அகரம்",
+      "filename": "அகரம்_30_670_0.jpg",
+      "operation": "normal",
+      "image_path": "../indian-scene-text-dataset/Images/அகரம்_30_670_0.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Tamil word 1 invert",
+      "language": "tam",
+      "expected_text": "அகரம்",
+      "filename": "அகரம்_30_670_0.jpg",
+      "operation": "invert",
+      "image_path": "../indian-scene-text-dataset/Images/அகரம்_30_670_0.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Tamil word 1 binarize",
+      "language": "tam",
+      "expected_text": "அகரம்",
+      "filename": "அகரம்_30_670_0.jpg",
+      "operation": "binarize",
+      "image_path": "../indian-scene-text-dataset/Images/அகரம்_30_670_0.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Punjabi word 1",
+      "language": "pan",
+      "expected_text": "ਉਸਦੇ",
+      "filename": "ਉਸਦੇ_30_3782_1.jpg",
+      "operation": "normal",
+      "image_path": "../indian-scene-text-dataset/Images/ਉਸਦੇ_30_3782_1.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Punjabi word 1 invert",
+      "language": "pan",
+      "expected_text": "ਉਸਦੇ",
+      "filename": "ਉਸਦੇ_30_3782_1.jpg",
+      "operation": "invert",
+      "image_path": "../indian-scene-text-dataset/Images/ਉਸਦੇ_30_3782_1.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Punjabi word 1 binarize",
+      "language": "pan",
+      "expected_text": "ਉਸਦੇ",
+      "filename": "ਉਸਦੇ_30_3782_1.jpg",
+      "operation": "binarize",
+      "image_path": "../indian-scene-text-dataset/Images/ਉਸਦੇ_30_3782_1.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Hindi word 1",
+      "language": "hin",
+      "expected_text": "अगर",
+      "filename": "अगर_25_308_0.jpg",
+      "operation": "normal",
+      "image_path": "../indian-scene-text-dataset/Images/अगर_25_308_0.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Hindi word 1 invert",
+      "language": "hin",
+      "expected_text": "अगर",
+      "filename": "अगर_25_308_0.jpg",
+      "operation": "invert",
+      "image_path": "../indian-scene-text-dataset/Images/अगर_25_308_0.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Hindi word 1 binarize",
+      "language": "hin",
+      "expected_text": "अगर",
+      "filename": "अगर_25_308_0.jpg",
+      "operation": "binarize",
+      "image_path": "../indian-scene-text-dataset/Images/अगर_25_308_0.jpg"
+    },
+    {
+      "id": 16,
+      "name": "English word 1",
+      "language": "eng",
+      "expected_text": "bombs",
+      "filename": "bombs_145_8619.jpg",
+      "operation": "normal",
+      "image_path": "../indian-scene-text-dataset/Images/bombs_145_8619.jpg"
+    },
+    {
+      "id": 17,
+      "name": "English word 1 invert",
+      "language": "eng",
+      "expected_text": "bombs",
+      "filename": "bombs_145_8619.jpg",
+      "operation": "invert",
+      "image_path": "../indian-scene-text-dataset/Images/bombs_145_8619.jpg"
+    },
+    {
+      "id": 18,
+      "name": "English word 1 binarize",
+      "language": "eng",
+      "expected_text": "bombs",
+      "filename": "bombs_145_8619.jpg",
+      "operation": "binarize",
+      "image_path": "../indian-scene-text-dataset/Images/bombs_145_8619.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Malayalam word 1 repeat",
+      "language": "mal",
+      "expected_text": "അകവൂർ",
+      "filename": "അകവൂർ_22_2655_0.jpg",
+      "operation": "normal",
+      "image_path": "../indian-scene-text-dataset/Images/അകവൂർ_22_2655_0.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Tamil word 1 repeat",
+      "language": "tam",
+      "expected_text": "அகரம்",
+      "filename": "அகரம்_30_670_0.jpg",
+      "operation": "normal",
+      "image_path": "../indian-scene-text-dataset/Images/அகரம்_30_670_0.jpg"
+    }
+  ],
+  "languages": {
+    "mal": {
+      "name": "Malayalam",
+      "script": "Malayalam",
+      "test_count": 4
+    },
+    "tel": {
+      "name": "Telugu",
+      "script": "Telugu",
+      "test_count": 3
+    },
+    "tam": {
+      "name": "Tamil",
+      "script": "Tamil",
+      "test_count": 4
+    },
+    "pan": {
+      "name": "Punjabi",
+      "script": "Gurmukhi",
+      "test_count": 3
+    },
+    "hin": {
+      "name": "Hindi",
+      "script": "Devanagari",
+      "test_count": 3
+    },
+    "eng": {
+      "name": "English",
+      "script": "Latin",
+      "test_count": 3
+    }
+  }
+}

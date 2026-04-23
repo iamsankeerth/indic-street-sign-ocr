@@ -1,0 +1,23 @@
+# Python dependencies for Indic Street Sign OCR
+
+# Core OCR framework
+paddlepaddle-gpu==3.2.1
+paddleocr>=3.5.0
+
+# Image processing
+Pillow>=9.0.0
+numpy>=1.21.0
+
+# GPU monitoring
+nvidia-ml-py>=11.0.0
+
+# HTTP server (built-in, no external dependency needed)
+# http.server is part of Python standard library
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=3.0.0
+
+# Development
+flake8>=4.0.0
+black>=22.0.0
